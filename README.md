@@ -1,5 +1,9 @@
 # MCP Trace Studio
 
+
+> **Video walkthrough:** https://youtu.be/pM7_A52DJ4k
+> **60-second overview:** https://youtu.be/wFy8hpgite4
+
 > Local-first observability dashboard that proxies MCP traffic, captures agent tool calls as traces, and lets you replay and diff runs — Chrome DevTools for AI agents.
 
 ![demo](docs/demo.gif)
